@@ -6,8 +6,8 @@ export const config = {
   emojis: {
     reviewing: process.env.EMOJI_REVIEWING || "eyes",
     approved: process.env.EMOJI_APPROVED || "white_check_mark",
-    mergedPikachu: process.env.EMOJI_MERGED_PIKACHU || "pikachu_dance",
-    mergedParty: process.env.EMOJI_MERGED_PARTY || "tada",
+    mergedPikachu: process.env.EMOJI_MERGED_PIKACHU || "dancing_pikach",
+    mergedParty: process.env.EMOJI_MERGED_PARTY || "partying_face",
   },
 } as const;
 

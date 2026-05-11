@@ -12,10 +12,10 @@ Your devs post messages in `#devs` (typically a PR link). You react with one of 
 | -------------- | -------------------- | ------------ |
 | 👀             | `eyes`               | reviewing    |
 | ✅             | `white_check_mark`   | approved     |
-| 💃 (Pikachu)   | `pikachu_dance`      | merged       |
-| 🎉             | `tada`               | merged       |
+| 💃 (Pikachu)   | `dancing_pikach`     | merged       |
+| 🥳             | `partying_face`      | merged       |
 
-Only your reactions count — `SLACK_REVIEWER_USER_ID` is enforced. Reactions from anyone else are ignored.
+Only your reactions count — `SLACK_REVIEWER_USER_ID` is enforced. (Either merged emoji on its own marks the PR as merged; you don't need both.) Reactions from anyone else are ignored.
 
 The PR "author" is the Slack user who posted the original message. Adding either of the merged emoji marks it as merged today; removing it backs the state down.
 
